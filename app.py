@@ -184,10 +184,6 @@ if st.button("Explain financial performance", disabled=not consent):
             st.caption("AI-generated commentary. Verify against the table.")
         else:
             st.warning("No commentary returned. Please try again.")
-
     except Exception as error:
-        st.error(f"Error type: {type(error).__name__}")
-        st.write(
-            "Interactions API available:",
-            hasattr(client, "interactions"),
-        )
+        message = str(error).replace(api_key, "[REDACTED]")
+        st.error(message)
