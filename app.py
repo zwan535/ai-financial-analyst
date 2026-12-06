@@ -186,5 +186,8 @@ if st.button("Explain financial performance", disabled=not consent):
             st.warning("No commentary returned. Please try again.")
 
     except Exception as error:
-        error_code = getattr(error, "code", "unknown")
-        st.error(f"Gemini request failed. Error code: {error_code}")
+        st.error(f"Error type: {type(error).__name__}")
+        st.write(
+            "Interactions API available:",
+            hasattr(client, "interactions"),
+        )
