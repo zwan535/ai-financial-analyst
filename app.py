@@ -171,7 +171,7 @@ if st.button("Explain financial performance", disabled=not consent):
     Financial data:
     """ + financial_data
 
-    try:
+        try:
         with st.spinner("Generating commentary..."):
             client = genai.Client(api_key=api_key)
 
@@ -186,6 +186,6 @@ if st.button("Explain financial performance", disabled=not consent):
         else:
             st.warning("No commentary returned. Please try again.")
 
-       except Exception as error:
+    except Exception as error:
         error_code = getattr(error, "code", "unknown")
         st.error(f"Gemini request failed. Error code: {error_code}")
