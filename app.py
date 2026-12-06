@@ -170,8 +170,7 @@ if st.button("Explain financial performance", disabled=not consent):
 
     Financial data:
     """ + financial_data
-
-        try:
+    try:
         with st.spinner("Generating commentary..."):
             client = genai.Client(api_key=api_key)
 
