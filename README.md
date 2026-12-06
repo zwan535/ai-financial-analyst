@@ -36,5 +36,5 @@ Python, Pandas, Matplotlib, openpyxl and Google Colab.
 Initial notebook prototype. Planned additions include a Streamlit
 interface, consolidated validation and automated tests.
 
-AI features are not implemented yet. This is an educational project
+AI features are implemented with Gemini API Key. This is an educational project
 and requires further validation before use in investment decisions.
