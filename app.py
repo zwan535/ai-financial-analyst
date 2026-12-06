@@ -175,7 +175,7 @@ if st.button("Explain financial performance", disabled=not consent):
             client = genai.Client(api_key=api_key)
 
             response = client.interactions.create(
-                model="gemini-4-hydrogen",
+                model="gemini-3.1-flash-lite",
                 input=prompt,
             )
 
