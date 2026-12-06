@@ -186,8 +186,6 @@ if st.button("Explain financial performance", disabled=not consent):
         else:
             st.warning("No commentary returned. Please try again.")
 
-    except Exception:
-        st.error(
-            "Gemini request failed. Check your key, model access, "
-            "regional eligibility and remaining free quota."
-        )
+       except Exception as error:
+        error_code = getattr(error, "code", "unknown")
+        st.error(f"Gemini request failed. Error code: {error_code}")
